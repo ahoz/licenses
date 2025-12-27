@@ -1,0 +1,37 @@
+DATENSCHUTZERKLÄRUNG
+
+1. Verantwortlicher
+Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
+
+Ahmet Taha Özdemir
+me@ahoz.de
+
+2. Verarbeitung personenbezogener Daten
+Der Entwickler dieser App erhebt, speichert oder verarbeitet keine personenbezogenen Daten der Nutzerinnen und Nutzer.
+
+Die App kann genutzt werden, ohne dass eine Registrierung, Anmeldung oder die Eingabe personenbezogener Daten erforderlich ist.
+
+3. Datenverarbeitung durch Apple
+Beim Download und bei der Nutzung der App werden personenbezogene Daten ausschließlich durch Apple Inc. verarbeitet. Dies kann insbesondere folgende Daten betreffen:
+
+- Apple-ID
+- Geräteinformationen
+- IP-Adresse
+
+4. Nutzungs- und Diagnosedaten
+Diese Datenverarbeitung erfolgt ausschließlich in der Verantwortung von Apple Inc. Der Entwickler dieser App hat keinen Zugriff auf diese Daten und ist hierfür nicht verantwortlich.
+
+Weitere Informationen zur Datenverarbeitung durch Apple finden Sie in der Datenschutzerklärung von Apple unter:
+https://www.apple.com/de/privacy/
+
+5. Weitergabe von Daten
+Eine Weitergabe personenbezogener Daten durch den Entwickler findet nicht statt, da keine personenbezogenen Daten erhoben werden.
+
+6. Rechte der betroffenen Personen
+Sofern personenbezogene Daten durch Apple verarbeitet werden, richten sich Ihre datenschutzrechtlichen Ansprüche (z. B. Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung) ausschließlich gegen Apple Inc. als verantwortliche Stelle.
+
+7. Änderungen dieser Datenschutzerklärung
+Der Entwickler behält sich vor, diese Datenschutzerklärung anzupassen, sofern rechtliche oder technische Änderungen dies erforderlich machen.
+
+8. Kontakt
+Bei Fragen zum Datenschutz im Zusammenhang mit dieser App können Sie sich jederzeit an die oben genannte Kontaktadresse wenden.
